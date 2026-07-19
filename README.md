@@ -110,8 +110,3 @@ Make sure your Firebase project includes matching app bundle IDs / package names
 - Guardian linking is managed via Firestore fields like `guardianEmail` and `isLinked`.
 - Local face recognition sync is handled by `lib/services/firebase_sync_service.dart`.
 
-## Repository
-
-This project is published to:
-
-`https://github.com/Muhammad-Hassan216/VisionMate`
